@@ -1,5 +1,155 @@
 [
   {
+    "date": "2026-12-25",
+    "picks": [
+      {
+        "symbol": "CRWV",
+        "classification": "Short Candidate",
+        "industry": "Software & IT Services / IT Services & Consulting",
+        "price": 57.08,
+        "net_score": -63.0,
+        "option_type": "put",
+        "strike": 57.5,
+        "expiration": "2027-01-15",
+        "dte_days": 21,
+        "premium": 8.24,
+        "cost_per_contract": 823.68,
+        "breakeven_price": 49.26,
+        "pct_move_to_breakeven": 13.69,
+        "target_price": 36.74,
+        "pct_move_to_target": -35.63,
+        "est_reward_per_contract_at_target": 1252.31,
+        "top_reasons": [
+          "price near upper Bollinger Band",
+          "strong downtrend (20<50<200 SMA)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 57.08,
+        "best_move_pct": 0.0,
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
+      },
+      {
+        "symbol": "SPCX",
+        "classification": "Short Candidate",
+        "industry": "Telecommunications Services",
+        "price": 155.13,
+        "net_score": -37.0,
+        "option_type": "put",
+        "strike": 155.0,
+        "expiration": "2027-01-15",
+        "dte_days": 21,
+        "premium": 10.58,
+        "cost_per_contract": 1057.79,
+        "breakeven_price": 144.42,
+        "pct_move_to_breakeven": 6.9,
+        "target_price": 127.93,
+        "pct_move_to_target": -17.53,
+        "est_reward_per_contract_at_target": 1648.95,
+        "top_reasons": [
+          "RSI approaching overbought (62.2)",
+          "price near upper Bollinger Band"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 155.13,
+        "best_move_pct": 0.0,
+        "current_price": 155.13,
+        "last_checked": "2026-12-25"
+      },
+      {
+        "symbol": "NFLX",
+        "classification": "Short Candidate",
+        "industry": "Software & IT Services / Online Services",
+        "price": 65.6,
+        "net_score": -35.0,
+        "option_type": "put",
+        "strike": 65.0,
+        "expiration": "2027-01-15",
+        "dte_days": 21,
+        "premium": 2.11,
+        "cost_per_contract": 210.81,
+        "breakeven_price": 62.89,
+        "pct_move_to_breakeven": 4.13,
+        "target_price": 59.38,
+        "pct_move_to_target": -9.48,
+        "est_reward_per_contract_at_target": 350.79,
+        "top_reasons": [
+          "RSI approaching overbought (64.3)",
+          "price at/above upper Bollinger Band"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 65.6,
+        "best_move_pct": 0.0,
+        "current_price": 65.6,
+        "last_checked": "2026-12-25"
+      },
+      {
+        "symbol": "CEG",
+        "classification": "Short Candidate",
+        "industry": "Electric Utilities & IPPs / Electric Utilities",
+        "price": 280.66,
+        "net_score": -34.0,
+        "option_type": "put",
+        "strike": 280.0,
+        "expiration": "2027-01-15",
+        "dte_days": 21,
+        "premium": 18.55,
+        "cost_per_contract": 1855.27,
+        "breakeven_price": 261.45,
+        "pct_move_to_breakeven": 6.85,
+        "target_price": 232.37,
+        "pct_move_to_target": -17.21,
+        "est_reward_per_contract_at_target": 2907.99,
+        "top_reasons": [
+          "RSI approaching overbought (62.2)",
+          "price near upper Bollinger Band"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 280.66,
+        "best_move_pct": 0.0,
+        "current_price": 280.66,
+        "last_checked": "2026-12-25"
+      },
+      {
+        "symbol": "MCHP",
+        "classification": "Short Candidate",
+        "industry": "Semiconductors & Semiconductor Equipment / Semiconductors",
+        "price": 67.33,
+        "net_score": -34.0,
+        "option_type": "put",
+        "strike": 67.5,
+        "expiration": "2027-01-15",
+        "dte_days": 21,
+        "premium": 5.37,
+        "cost_per_contract": 537.01,
+        "breakeven_price": 62.13,
+        "pct_move_to_breakeven": 7.72,
+        "target_price": 53.87,
+        "pct_move_to_target": -20.0,
+        "est_reward_per_contract_at_target": 826.31,
+        "top_reasons": [
+          "price near upper Bollinger Band",
+          "strong downtrend (20<50<200 SMA)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 67.33,
+        "best_move_pct": 0.0,
+        "current_price": 67.33,
+        "last_checked": "2026-12-25"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "picks": [
       {
@@ -26,10 +176,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 55.72,
-        "best_move_pct": 0.0,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "best_price": 55.08,
+        "best_move_pct": -1.15,
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ROP",
@@ -55,10 +205,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 446.68,
-        "best_move_pct": 0.0,
-        "current_price": 446.68,
-        "last_checked": "2026-12-24"
+        "best_price": 452.08,
+        "best_move_pct": 1.21,
+        "current_price": 452.05,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CEG",
@@ -84,10 +234,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 281.61,
-        "best_move_pct": 0.0,
-        "current_price": 281.61,
-        "last_checked": "2026-12-24"
+        "best_price": 280.12,
+        "best_move_pct": -0.53,
+        "current_price": 280.66,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MCHP",
@@ -113,10 +263,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 66.86,
-        "best_move_pct": 0.0,
-        "current_price": 66.86,
-        "last_checked": "2026-12-24"
+        "best_price": 66.44,
+        "best_move_pct": -0.63,
+        "current_price": 67.33,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SPCX",
@@ -142,10 +292,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 154.91,
-        "best_move_pct": 0.0,
-        "current_price": 154.91,
-        "last_checked": "2026-12-24"
+        "best_price": 154.9,
+        "best_move_pct": -0.01,
+        "current_price": 155.13,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -178,8 +328,8 @@
         "outcome": "open",
         "best_price": 50.97,
         "best_move_pct": -2.52,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CEG",
@@ -207,8 +357,8 @@
         "outcome": "open",
         "best_price": 277.87,
         "best_move_pct": -0.65,
-        "current_price": 281.61,
-        "last_checked": "2026-12-24"
+        "current_price": 280.66,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MDLZ",
@@ -234,10 +384,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 63.47,
-        "best_move_pct": 1.31,
-        "current_price": 63.26,
-        "last_checked": "2026-12-24"
+        "best_price": 63.91,
+        "best_move_pct": 2.01,
+        "current_price": 63.91,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "INTC",
@@ -265,8 +415,8 @@
         "outcome": "open",
         "best_price": 55.37,
         "best_move_pct": -2.64,
-        "current_price": 57.95,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MCHP",
@@ -294,8 +444,8 @@
         "outcome": "open",
         "best_price": 64.95,
         "best_move_pct": -1.83,
-        "current_price": 66.86,
-        "last_checked": "2026-12-24"
+        "current_price": 67.33,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -328,8 +478,8 @@
         "outcome": "open",
         "best_price": 50.97,
         "best_move_pct": -7.06,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "RKLB",
@@ -357,8 +507,8 @@
         "outcome": "open",
         "best_price": 55.88,
         "best_move_pct": -8.57,
-        "current_price": 57.4,
-        "last_checked": "2026-12-24"
+        "current_price": 56.45,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CEG",
@@ -386,8 +536,8 @@
         "outcome": "open",
         "best_price": 277.38,
         "best_move_pct": -1.22,
-        "current_price": 281.61,
-        "last_checked": "2026-12-24"
+        "current_price": 280.66,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CCEP",
@@ -413,10 +563,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 115.92,
-        "best_move_pct": 1.83,
-        "current_price": 115.81,
-        "last_checked": "2026-12-24"
+        "best_price": 116.39,
+        "best_move_pct": 2.24,
+        "current_price": 116.34,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SPCX",
@@ -444,8 +594,8 @@
         "outcome": "open",
         "best_price": 146.96,
         "best_move_pct": -3.18,
-        "current_price": 154.91,
-        "last_checked": "2026-12-24"
+        "current_price": 155.13,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -478,8 +628,8 @@
         "outcome": "open",
         "best_price": 50.97,
         "best_move_pct": -8.2,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SPCX",
@@ -507,8 +657,8 @@
         "outcome": "open",
         "best_price": 146.96,
         "best_move_pct": -4.55,
-        "current_price": 154.91,
-        "last_checked": "2026-12-24"
+        "current_price": 155.13,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "RKLB",
@@ -536,8 +686,8 @@
         "outcome": "open",
         "best_price": 55.88,
         "best_move_pct": -6.77,
-        "current_price": 57.4,
-        "last_checked": "2026-12-24"
+        "current_price": 56.45,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CEG",
@@ -565,8 +715,8 @@
         "outcome": "open",
         "best_price": 273.71,
         "best_move_pct": 0.0,
-        "current_price": 281.61,
-        "last_checked": "2026-12-24"
+        "current_price": 280.66,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "LIN",
@@ -591,11 +741,11 @@
         ],
         "context_note": null,
         "resolved": false,
-        "outcome": "open",
-        "best_price": 506.25,
-        "best_move_pct": 2.46,
-        "current_price": 504.86,
-        "last_checked": "2026-12-24"
+        "outcome": "open_profitable",
+        "best_price": 508.67,
+        "best_move_pct": 2.95,
+        "current_price": 508.48,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -628,8 +778,8 @@
         "outcome": "open",
         "best_price": 50.55,
         "best_move_pct": -2.03,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ROP",
@@ -657,8 +807,8 @@
         "outcome": "open",
         "best_price": 457.78,
         "best_move_pct": 2.78,
-        "current_price": 446.68,
-        "last_checked": "2026-12-24"
+        "current_price": 452.05,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SPCX",
@@ -686,8 +836,8 @@
         "outcome": "open",
         "best_price": 146.96,
         "best_move_pct": -3.57,
-        "current_price": 154.91,
-        "last_checked": "2026-12-24"
+        "current_price": 155.13,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "GILD",
@@ -713,10 +863,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 162.78,
-        "best_move_pct": 5.33,
-        "current_price": 161.97,
-        "last_checked": "2026-12-24"
+        "best_price": 163.44,
+        "best_move_pct": 5.75,
+        "current_price": 163.39,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MDLZ",
@@ -742,10 +892,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 63.55,
-        "best_move_pct": 1.49,
-        "current_price": 63.26,
-        "last_checked": "2026-12-24"
+        "best_price": 63.91,
+        "best_move_pct": 2.06,
+        "current_price": 63.91,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -778,8 +928,8 @@
         "outcome": "open_profitable",
         "best_price": 114.31,
         "best_move_pct": 6.71,
-        "current_price": 110.8,
-        "last_checked": "2026-12-24"
+        "current_price": 112.91,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ROP",
@@ -807,8 +957,8 @@
         "outcome": "open",
         "best_price": 457.78,
         "best_move_pct": 2.78,
-        "current_price": 446.68,
-        "last_checked": "2026-12-24"
+        "current_price": 452.05,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WMT",
@@ -834,10 +984,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 123.66,
-        "best_move_pct": 3.59,
-        "current_price": 123.32,
-        "last_checked": "2026-12-24"
+        "best_price": 124.81,
+        "best_move_pct": 4.56,
+        "current_price": 124.69,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADSK",
@@ -865,8 +1015,8 @@
         "outcome": "open",
         "best_price": 226.06,
         "best_move_pct": 4.28,
-        "current_price": 215.79,
-        "last_checked": "2026-12-24"
+        "current_price": 218.76,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WDAY",
@@ -892,10 +1042,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 167.9,
-        "best_move_pct": 4.74,
-        "current_price": 162.8,
-        "last_checked": "2026-12-24"
+        "best_price": 168.01,
+        "best_move_pct": 4.81,
+        "current_price": 166.91,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -928,8 +1078,8 @@
         "outcome": "open",
         "best_price": 457.78,
         "best_move_pct": 2.48,
-        "current_price": 446.68,
-        "last_checked": "2026-12-24"
+        "current_price": 452.05,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -955,10 +1105,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 465.73,
-        "best_move_pct": 10.27,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "best_price": 466.82,
+        "best_move_pct": 10.53,
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "PAYX",
@@ -986,8 +1136,8 @@
         "outcome": "open_profitable",
         "best_price": 114.31,
         "best_move_pct": 7.47,
-        "current_price": 110.8,
-        "last_checked": "2026-12-24"
+        "current_price": 112.91,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADBE",
@@ -1012,11 +1162,11 @@
         ],
         "context_note": null,
         "resolved": false,
-        "outcome": "open",
-        "best_price": 207.98,
-        "best_move_pct": 4.98,
-        "current_price": 205.09,
-        "last_checked": "2026-12-24"
+        "outcome": "open_profitable",
+        "best_price": 210.3,
+        "best_move_pct": 6.15,
+        "current_price": 209.43,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WDAY",
@@ -1042,10 +1192,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 167.9,
-        "best_move_pct": 4.12,
-        "current_price": 162.8,
-        "last_checked": "2026-12-24"
+        "best_price": 168.01,
+        "best_move_pct": 4.19,
+        "current_price": 166.91,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1078,8 +1228,8 @@
         "outcome": "open",
         "best_price": 457.78,
         "best_move_pct": 1.22,
-        "current_price": 446.68,
-        "last_checked": "2026-12-24"
+        "current_price": 452.05,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADBE",
@@ -1104,11 +1254,11 @@
         ],
         "context_note": null,
         "resolved": false,
-        "outcome": "open",
-        "best_price": 207.98,
-        "best_move_pct": 4.94,
-        "current_price": 205.09,
-        "last_checked": "2026-12-24"
+        "outcome": "open_profitable",
+        "best_price": 210.3,
+        "best_move_pct": 6.11,
+        "current_price": 209.43,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WDAY",
@@ -1134,10 +1284,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 167.9,
-        "best_move_pct": 4.5,
-        "current_price": 162.8,
-        "last_checked": "2026-12-24"
+        "best_price": 168.01,
+        "best_move_pct": 4.57,
+        "current_price": 166.91,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -1163,10 +1313,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 465.73,
-        "best_move_pct": 8.42,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "best_price": 466.82,
+        "best_move_pct": 8.67,
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "GEHC",
@@ -1192,10 +1342,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 79.3,
-        "best_move_pct": 4.55,
-        "current_price": 79.06,
-        "last_checked": "2026-12-24"
+        "best_price": 79.81,
+        "best_move_pct": 5.22,
+        "current_price": 79.61,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1226,10 +1376,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 49.12,
-        "best_move_pct": 1.63,
-        "current_price": 49.08,
-        "last_checked": "2026-12-24"
+        "best_price": 49.55,
+        "best_move_pct": 2.52,
+        "current_price": 49.53,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADSK",
@@ -1257,8 +1407,8 @@
         "outcome": "open",
         "best_price": 229.38,
         "best_move_pct": 0.0,
-        "current_price": 215.79,
-        "last_checked": "2026-12-24"
+        "current_price": 218.76,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "TSLA",
@@ -1286,8 +1436,8 @@
         "outcome": "open_profitable",
         "best_price": 406.02,
         "best_move_pct": 16.3,
-        "current_price": 394.03,
-        "last_checked": "2026-12-24"
+        "current_price": 393.4,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "KDP",
@@ -1315,8 +1465,8 @@
         "outcome": "open",
         "best_price": 33.73,
         "best_move_pct": 2.4,
-        "current_price": 33.16,
-        "last_checked": "2026-12-24"
+        "current_price": 33.43,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -1342,10 +1492,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 465.73,
-        "best_move_pct": 5.91,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "best_price": 466.82,
+        "best_move_pct": 6.16,
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1375,11 +1525,11 @@
         ],
         "context_note": null,
         "resolved": false,
-        "outcome": "open",
-        "best_price": 56.48,
-        "best_move_pct": 3.54,
-        "current_price": 56.41,
-        "last_checked": "2026-12-24"
+        "outcome": "open_profitable",
+        "best_price": 57.47,
+        "best_move_pct": 5.35,
+        "current_price": 57.21,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADSK",
@@ -1407,8 +1557,8 @@
         "outcome": "open",
         "best_price": 232.35,
         "best_move_pct": 0.56,
-        "current_price": 215.79,
-        "last_checked": "2026-12-24"
+        "current_price": 218.76,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "KDP",
@@ -1436,8 +1586,8 @@
         "outcome": "open",
         "best_price": 33.73,
         "best_move_pct": 1.93,
-        "current_price": 33.16,
-        "last_checked": "2026-12-24"
+        "current_price": 33.43,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CSX",
@@ -1463,10 +1613,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 49.3,
-        "best_move_pct": 2.3,
-        "current_price": 49.08,
-        "last_checked": "2026-12-24"
+        "best_price": 49.55,
+        "best_move_pct": 2.82,
+        "current_price": 49.53,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "TSLA",
@@ -1494,8 +1644,8 @@
         "outcome": "open_profitable",
         "best_price": 406.02,
         "best_move_pct": 16.75,
-        "current_price": 394.03,
-        "last_checked": "2026-12-24"
+        "current_price": 393.4,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1526,10 +1676,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 208.39,
-        "best_move_pct": 0.1,
-        "current_price": 205.09,
-        "last_checked": "2026-12-24"
+        "best_price": 210.3,
+        "best_move_pct": 1.01,
+        "current_price": 209.43,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -1557,8 +1707,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -14.85,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SNDK",
@@ -1586,8 +1736,8 @@
         "outcome": "open",
         "best_price": 98.44,
         "best_move_pct": 5.35,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "TSLA",
@@ -1615,8 +1765,8 @@
         "outcome": "open_profitable",
         "best_price": 406.02,
         "best_move_pct": 16.33,
-        "current_price": 394.03,
-        "last_checked": "2026-12-24"
+        "current_price": 393.4,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -1642,10 +1792,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 465.73,
-        "best_move_pct": 1.73,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "best_price": 466.82,
+        "best_move_pct": 1.96,
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1678,8 +1828,8 @@
         "outcome": "open",
         "best_price": 201.81,
         "best_move_pct": 3.71,
-        "current_price": 196.15,
-        "last_checked": "2026-12-24"
+        "current_price": 193.79,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "FTNT",
@@ -1707,8 +1857,8 @@
         "outcome": "open_profitable",
         "best_price": 165.76,
         "best_move_pct": -10.22,
-        "current_price": 199.38,
-        "last_checked": "2026-12-24"
+        "current_price": 202.13,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWD",
@@ -1736,8 +1886,8 @@
         "outcome": "open_profitable",
         "best_price": 222.34,
         "best_move_pct": -13.59,
-        "current_price": 257.08,
-        "last_checked": "2026-12-24"
+        "current_price": 259.54,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -1765,8 +1915,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -10.88,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SNDK",
@@ -1794,8 +1944,8 @@
         "outcome": "open",
         "best_price": 98.44,
         "best_move_pct": 9.76,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1828,8 +1978,8 @@
         "outcome": "open",
         "best_price": 201.81,
         "best_move_pct": 2.52,
-        "current_price": 196.15,
-        "last_checked": "2026-12-24"
+        "current_price": 193.79,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -1857,8 +2007,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -11.63,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WDAY",
@@ -1886,8 +2036,8 @@
         "outcome": "open",
         "best_price": 176.96,
         "best_move_pct": 3.41,
-        "current_price": 162.8,
-        "last_checked": "2026-12-24"
+        "current_price": 166.91,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SNDK",
@@ -1915,8 +2065,8 @@
         "outcome": "open",
         "best_price": 98.44,
         "best_move_pct": 8.34,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -1944,8 +2094,8 @@
         "outcome": "open",
         "best_price": 477.78,
         "best_move_pct": 4.14,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -1978,8 +2128,8 @@
         "outcome": "open_profitable",
         "best_price": 222.34,
         "best_move_pct": -16.84,
-        "current_price": 257.08,
-        "last_checked": "2026-12-24"
+        "current_price": 259.54,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "MSFT",
@@ -2007,8 +2157,8 @@
         "outcome": "open_profitable",
         "best_price": 477.78,
         "best_move_pct": 6.13,
-        "current_price": 460.1,
-        "last_checked": "2026-12-24"
+        "current_price": 466.79,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "DXCM",
@@ -2034,10 +2184,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 81.53,
-        "best_move_pct": 12.42,
-        "current_price": 80.56,
-        "last_checked": "2026-12-24"
+        "best_price": 81.94,
+        "best_move_pct": 12.99,
+        "current_price": 81.64,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "FTNT",
@@ -2065,8 +2215,8 @@
         "outcome": "open",
         "best_price": 165.76,
         "best_move_pct": -7.01,
-        "current_price": 199.38,
-        "last_checked": "2026-12-24"
+        "current_price": 202.13,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -2094,8 +2244,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -16.5,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -2128,8 +2278,8 @@
         "outcome": "open_profitable",
         "best_price": 222.34,
         "best_move_pct": -18.11,
-        "current_price": 257.08,
-        "last_checked": "2026-12-24"
+        "current_price": 259.54,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "DXCM",
@@ -2155,10 +2305,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 81.53,
-        "best_move_pct": 13.9,
-        "current_price": 80.56,
-        "last_checked": "2026-12-24"
+        "best_price": 81.94,
+        "best_move_pct": 14.47,
+        "current_price": 81.64,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -2186,8 +2336,8 @@
         "outcome": "open_profitable",
         "best_price": 39.98,
         "best_move_pct": -26.79,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CTAS",
@@ -2215,8 +2365,8 @@
         "outcome": "open_profitable",
         "best_price": 228.93,
         "best_move_pct": 4.79,
-        "current_price": 225.14,
-        "last_checked": "2026-12-24"
+        "current_price": 228.26,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "INTC",
@@ -2244,8 +2394,8 @@
         "outcome": "open_profitable",
         "best_price": 51.27,
         "best_move_pct": -18.72,
-        "current_price": 57.95,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -2278,8 +2428,8 @@
         "outcome": "open_profitable",
         "best_price": 222.34,
         "best_move_pct": -18.11,
-        "current_price": 257.08,
-        "last_checked": "2026-12-24"
+        "current_price": 259.54,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "DXCM",
@@ -2305,10 +2455,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open_profitable",
-        "best_price": 81.53,
-        "best_move_pct": 13.9,
-        "current_price": 80.56,
-        "last_checked": "2026-12-24"
+        "best_price": 81.94,
+        "best_move_pct": 14.47,
+        "current_price": 81.64,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -2336,8 +2486,8 @@
         "outcome": "open_profitable",
         "best_price": 39.98,
         "best_move_pct": -26.79,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CTAS",
@@ -2365,8 +2515,8 @@
         "outcome": "open_profitable",
         "best_price": 228.93,
         "best_move_pct": 4.79,
-        "current_price": 225.14,
-        "last_checked": "2026-12-24"
+        "current_price": 228.26,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "INTC",
@@ -2394,8 +2544,8 @@
         "outcome": "open_profitable",
         "best_price": 51.27,
         "best_move_pct": -18.72,
-        "current_price": 57.95,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -2428,8 +2578,8 @@
         "outcome": "open_profitable",
         "best_price": 39.98,
         "best_move_pct": -23.45,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "TTWO",
@@ -2487,8 +2637,8 @@
         "outcome": "open_profitable",
         "best_price": 106.46,
         "best_move_pct": 21.14,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "RKLB",
@@ -2516,8 +2666,8 @@
         "outcome": "open",
         "best_price": 50.53,
         "best_move_pct": -13.16,
-        "current_price": 57.4,
-        "last_checked": "2026-12-24"
+        "current_price": 56.45,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "WDAY",
@@ -2545,8 +2695,8 @@
         "outcome": "open",
         "best_price": 178.78,
         "best_move_pct": 1.64,
-        "current_price": 162.8,
-        "last_checked": "2026-12-24"
+        "current_price": 166.91,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -2579,8 +2729,8 @@
         "outcome": "open_profitable",
         "best_price": 197.78,
         "best_move_pct": -16.81,
-        "current_price": 211.34,
-        "last_checked": "2026-12-24"
+        "current_price": 211.31,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "INTU",
@@ -2608,8 +2758,8 @@
         "outcome": "open",
         "best_price": 290.69,
         "best_move_pct": 7.51,
-        "current_price": 278.99,
-        "last_checked": "2026-12-24"
+        "current_price": 284.59,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -2637,8 +2787,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -16.74,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "SNDK",
@@ -2666,8 +2816,8 @@
         "outcome": "open_profitable",
         "best_price": 106.46,
         "best_move_pct": 18.62,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "ADSK",
@@ -2695,8 +2845,8 @@
         "outcome": "open",
         "best_price": 254.66,
         "best_move_pct": 5.43,
-        "current_price": 215.79,
-        "last_checked": "2026-12-24"
+        "current_price": 218.76,
+        "last_checked": "2026-12-25"
       }
     ]
   },
@@ -2729,8 +2879,8 @@
         "outcome": "open_profitable",
         "best_price": 106.46,
         "best_move_pct": 25.25,
-        "current_price": 87.33,
-        "last_checked": "2026-12-24"
+        "current_price": 87.44,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "TTWO",
@@ -2758,8 +2908,8 @@
         "outcome": "open_profitable",
         "best_price": 197.78,
         "best_move_pct": -14.12,
-        "current_price": 211.34,
-        "last_checked": "2026-12-24"
+        "current_price": 211.31,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "INTU",
@@ -2787,8 +2937,8 @@
         "outcome": "open",
         "best_price": 290.69,
         "best_move_pct": 6.77,
-        "current_price": 278.99,
-        "last_checked": "2026-12-24"
+        "current_price": 284.59,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "CRWV",
@@ -2816,8 +2966,8 @@
         "outcome": "open",
         "best_price": 39.98,
         "best_move_pct": -9.47,
-        "current_price": 55.72,
-        "last_checked": "2026-12-24"
+        "current_price": 57.08,
+        "last_checked": "2026-12-25"
       },
       {
         "symbol": "PYPL",
@@ -2845,8 +2995,8 @@
         "outcome": "open",
         "best_price": 60.62,
         "best_move_pct": 2.47,
-        "current_price": 56.41,
-        "last_checked": "2026-12-24"
+        "current_price": 57.21,
+        "last_checked": "2026-12-25"
       }
     ]
   },
