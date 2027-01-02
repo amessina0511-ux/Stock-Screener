@@ -1,5 +1,155 @@
 [
   {
+    "date": "2027-01-02",
+    "picks": [
+      {
+        "symbol": "CRWV",
+        "classification": "Short Candidate",
+        "industry": "Software & IT Services / IT Services & Consulting",
+        "price": 51.55,
+        "net_score": -44.0,
+        "option_type": "put",
+        "strike": 52.5,
+        "expiration": "2027-02-19",
+        "dte_days": 48,
+        "premium": 11.34,
+        "cost_per_contract": 1134.32,
+        "breakeven_price": 41.16,
+        "pct_move_to_breakeven": 20.16,
+        "target_price": 23.82,
+        "pct_move_to_target": -53.8,
+        "est_reward_per_contract_at_target": 1733.82,
+        "top_reasons": [
+          "strong downtrend (20<50<200 SMA)",
+          "negative earnings (PE n/m)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 51.55,
+        "best_move_pct": 0.0,
+        "current_price": 51.55,
+        "last_checked": "2027-01-02"
+      },
+      {
+        "symbol": "ABNB",
+        "classification": "Long Candidate",
+        "industry": "Software & IT Services / Online Services",
+        "price": 178.09,
+        "net_score": 40.0,
+        "option_type": "call",
+        "strike": 180.0,
+        "expiration": "2027-02-19",
+        "dte_days": 48,
+        "premium": 11.79,
+        "cost_per_contract": 1179.38,
+        "breakeven_price": 191.79,
+        "pct_move_to_breakeven": 7.69,
+        "target_price": 208.8,
+        "pct_move_to_target": 17.25,
+        "est_reward_per_contract_at_target": 1700.89,
+        "top_reasons": [
+          "price at/below lower Bollinger Band",
+          "strong uptrend (20>50>200 SMA)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 178.09,
+        "best_move_pct": 0.0,
+        "current_price": 178.09,
+        "last_checked": "2027-01-02"
+      },
+      {
+        "symbol": "INTC",
+        "classification": "Short Candidate",
+        "industry": "Semiconductors & Semiconductor Equipment / Semiconductors",
+        "price": 55.52,
+        "net_score": -31.0,
+        "option_type": "put",
+        "strike": 55.0,
+        "expiration": "2027-02-19",
+        "dte_days": 48,
+        "premium": 7.05,
+        "cost_per_contract": 705.2,
+        "breakeven_price": 47.95,
+        "pct_move_to_breakeven": 13.64,
+        "target_price": 36.62,
+        "pct_move_to_target": -34.04,
+        "est_reward_per_contract_at_target": 1132.87,
+        "top_reasons": [
+          "strong downtrend (20<50<200 SMA)",
+          "negative earnings (PE n/m)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 55.52,
+        "best_move_pct": 0.0,
+        "current_price": 55.52,
+        "last_checked": "2027-01-02"
+      },
+      {
+        "symbol": "SNDK",
+        "classification": "Long Candidate",
+        "industry": "Computers, Phones & Household Electronics / Computer Hardware",
+        "price": 83.8,
+        "net_score": 30.0,
+        "option_type": "call",
+        "strike": 85.0,
+        "expiration": "2027-02-19",
+        "dte_days": 48,
+        "premium": 13.8,
+        "cost_per_contract": 1379.54,
+        "breakeven_price": 98.8,
+        "pct_move_to_breakeven": 17.89,
+        "target_price": 119.42,
+        "pct_move_to_target": 42.51,
+        "est_reward_per_contract_at_target": 2062.92,
+        "top_reasons": [
+          "RSI oversold (20.5)",
+          "low PE (1.1)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 83.8,
+        "best_move_pct": 0.0,
+        "current_price": 83.8,
+        "last_checked": "2027-01-02"
+      },
+      {
+        "symbol": "CCEP",
+        "classification": "Long Candidate",
+        "industry": "Beverages / Non-Alcoholic Beverages",
+        "price": 114.24,
+        "net_score": 28.0,
+        "option_type": "call",
+        "strike": 115.0,
+        "expiration": "2027-02-19",
+        "dte_days": 48,
+        "premium": 4.63,
+        "cost_per_contract": 462.95,
+        "breakeven_price": 119.63,
+        "pct_move_to_breakeven": 4.72,
+        "target_price": 126.04,
+        "pct_move_to_target": 10.33,
+        "est_reward_per_contract_at_target": 640.75,
+        "top_reasons": [
+          "price near lower Bollinger Band",
+          "strong uptrend (20>50>200 SMA)"
+        ],
+        "context_note": null,
+        "resolved": false,
+        "outcome": "open",
+        "best_price": 114.24,
+        "best_move_pct": 0.0,
+        "current_price": 114.24,
+        "last_checked": "2027-01-02"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "picks": [
       {
@@ -26,10 +176,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 51.55,
-        "best_move_pct": 0.0,
+        "best_price": 50.96,
+        "best_move_pct": -1.14,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ABNB",
@@ -55,10 +205,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 178.09,
-        "best_move_pct": 0.0,
+        "best_price": 180.43,
+        "best_move_pct": 1.31,
         "current_price": 178.09,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -84,10 +234,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 55.52,
-        "best_move_pct": 0.0,
+        "best_price": 54.8,
+        "best_move_pct": -1.3,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -113,10 +263,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 83.8,
-        "best_move_pct": 0.0,
+        "best_price": 86.56,
+        "best_move_pct": 3.29,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CCEP",
@@ -142,10 +292,10 @@
         "context_note": null,
         "resolved": false,
         "outcome": "open",
-        "best_price": 114.24,
-        "best_move_pct": 0.0,
+        "best_price": 115.41,
+        "best_move_pct": 1.02,
         "current_price": 114.24,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -179,7 +329,7 @@
         "best_price": 50.96,
         "best_move_pct": -5.33,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "FTNT",
@@ -208,7 +358,7 @@
         "best_price": 209.61,
         "best_move_pct": -2.46,
         "current_price": 213.79,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -237,7 +387,7 @@
         "best_price": 54.8,
         "best_move_pct": -3.08,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -266,7 +416,7 @@
         "best_price": 455.95,
         "best_move_pct": 0.0,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -295,7 +445,7 @@
         "best_price": 86.56,
         "best_move_pct": 1.18,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -329,7 +479,7 @@
         "best_price": 50.96,
         "best_move_pct": -9.71,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -358,7 +508,7 @@
         "best_price": 54.8,
         "best_move_pct": -4.75,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -387,7 +537,7 @@
         "best_price": 459.62,
         "best_move_pct": 0.2,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -416,7 +566,7 @@
         "best_price": 89.6,
         "best_move_pct": 3.57,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MCHP",
@@ -445,7 +595,7 @@
         "best_price": 64.31,
         "best_move_pct": -4.57,
         "current_price": 65.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -479,7 +629,7 @@
         "best_price": 50.96,
         "best_move_pct": -11.8,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -508,7 +658,7 @@
         "best_price": 148.19,
         "best_move_pct": -4.05,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -537,7 +687,7 @@
         "best_price": 54.8,
         "best_move_pct": -6.24,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -566,7 +716,7 @@
         "best_price": 459.62,
         "best_move_pct": 1.1,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -595,7 +745,7 @@
         "best_price": 89.6,
         "best_move_pct": 2.17,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -629,7 +779,7 @@
         "best_price": 50.96,
         "best_move_pct": -10.72,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -658,7 +808,7 @@
         "best_price": 148.19,
         "best_move_pct": -4.47,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "NFLX",
@@ -687,7 +837,7 @@
         "best_price": 61.48,
         "best_move_pct": -6.28,
         "current_price": 62.33,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -716,7 +866,7 @@
         "best_price": 266.34,
         "best_move_pct": -5.1,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MCHP",
@@ -745,7 +895,7 @@
         "best_price": 64.31,
         "best_move_pct": -4.49,
         "current_price": 65.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -779,7 +929,7 @@
         "best_price": 50.96,
         "best_move_pct": -10.72,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -808,7 +958,7 @@
         "best_price": 148.19,
         "best_move_pct": -4.47,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "NFLX",
@@ -837,7 +987,7 @@
         "best_price": 61.48,
         "best_move_pct": -6.28,
         "current_price": 62.33,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -866,7 +1016,7 @@
         "best_price": 266.34,
         "best_move_pct": -5.1,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MCHP",
@@ -895,7 +1045,7 @@
         "best_price": 64.31,
         "best_move_pct": -4.49,
         "current_price": 65.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -929,7 +1079,7 @@
         "best_price": 50.96,
         "best_move_pct": -8.54,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -958,7 +1108,7 @@
         "best_price": 459.62,
         "best_move_pct": 2.9,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -987,7 +1137,7 @@
         "best_price": 266.34,
         "best_move_pct": -5.42,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MCHP",
@@ -1016,7 +1166,7 @@
         "best_price": 64.31,
         "best_move_pct": -3.81,
         "current_price": 65.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -1045,7 +1195,7 @@
         "best_price": 148.19,
         "best_move_pct": -4.34,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1079,7 +1229,7 @@
         "best_price": 50.96,
         "best_move_pct": -2.54,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -1108,7 +1258,7 @@
         "best_price": 266.34,
         "best_move_pct": -4.77,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MDLZ",
@@ -1137,7 +1287,7 @@
         "best_price": 64.61,
         "best_move_pct": 3.13,
         "current_price": 62.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -1166,7 +1316,7 @@
         "best_price": 54.8,
         "best_move_pct": -3.64,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MCHP",
@@ -1195,7 +1345,7 @@
         "best_price": 64.31,
         "best_move_pct": -2.8,
         "current_price": 65.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1229,7 +1379,7 @@
         "best_price": 50.96,
         "best_move_pct": -7.08,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "RKLB",
@@ -1258,7 +1408,7 @@
         "best_price": 51.21,
         "best_move_pct": -16.21,
         "current_price": 51.95,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -1287,7 +1437,7 @@
         "best_price": 266.34,
         "best_move_pct": -5.15,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CCEP",
@@ -1316,7 +1466,7 @@
         "best_price": 117.17,
         "best_move_pct": 2.93,
         "current_price": 114.24,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -1345,7 +1495,7 @@
         "best_price": 146.96,
         "best_move_pct": -3.18,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1379,7 +1529,7 @@
         "best_price": 50.96,
         "best_move_pct": -8.21,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -1408,7 +1558,7 @@
         "best_price": 146.96,
         "best_move_pct": -4.55,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "RKLB",
@@ -1437,7 +1587,7 @@
         "best_price": 51.21,
         "best_move_pct": -14.56,
         "current_price": 51.95,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CEG",
@@ -1466,7 +1616,7 @@
         "best_price": 266.34,
         "best_move_pct": -2.69,
         "current_price": 267.18,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "LIN",
@@ -1495,7 +1645,7 @@
         "best_price": 512.81,
         "best_move_pct": 3.79,
         "current_price": 499.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1529,7 +1679,7 @@
         "best_price": 50.55,
         "best_move_pct": -2.03,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -1558,7 +1708,7 @@
         "best_price": 459.62,
         "best_move_pct": 3.19,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SPCX",
@@ -1587,7 +1737,7 @@
         "best_price": 146.96,
         "best_move_pct": -3.57,
         "current_price": 152.27,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "GILD",
@@ -1616,7 +1766,7 @@
         "best_price": 166.98,
         "best_move_pct": 8.04,
         "current_price": 163.78,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MDLZ",
@@ -1645,7 +1795,7 @@
         "best_price": 64.61,
         "best_move_pct": 3.18,
         "current_price": 62.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1679,7 +1829,7 @@
         "best_price": 114.81,
         "best_move_pct": 7.18,
         "current_price": 113.89,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ROP",
@@ -1708,7 +1858,7 @@
         "best_price": 459.62,
         "best_move_pct": 3.19,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WMT",
@@ -1737,7 +1887,7 @@
         "best_price": 125.57,
         "best_move_pct": 5.19,
         "current_price": 123.2,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADSK",
@@ -1766,7 +1916,7 @@
         "best_price": 226.06,
         "best_move_pct": 4.28,
         "current_price": 218.36,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WDAY",
@@ -1795,7 +1945,7 @@
         "best_price": 170.54,
         "best_move_pct": 6.39,
         "current_price": 167.46,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1829,7 +1979,7 @@
         "best_price": 459.62,
         "best_move_pct": 2.89,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -1858,7 +2008,7 @@
         "best_price": 467.15,
         "best_move_pct": 10.61,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "PAYX",
@@ -1887,7 +2037,7 @@
         "best_price": 114.81,
         "best_move_pct": 7.94,
         "current_price": 113.89,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADBE",
@@ -1916,7 +2066,7 @@
         "best_price": 210.3,
         "best_move_pct": 6.15,
         "current_price": 202.24,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WDAY",
@@ -1945,7 +2095,7 @@
         "best_price": 170.54,
         "best_move_pct": 5.76,
         "current_price": 167.46,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -1979,7 +2129,7 @@
         "best_price": 459.62,
         "best_move_pct": 1.63,
         "current_price": 452.23,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADBE",
@@ -2008,7 +2158,7 @@
         "best_price": 210.3,
         "best_move_pct": 6.11,
         "current_price": 202.24,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WDAY",
@@ -2037,7 +2187,7 @@
         "best_price": 170.54,
         "best_move_pct": 6.14,
         "current_price": 167.46,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -2066,7 +2216,7 @@
         "best_price": 467.15,
         "best_move_pct": 8.75,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "GEHC",
@@ -2095,7 +2245,7 @@
         "best_price": 80.46,
         "best_move_pct": 6.08,
         "current_price": 79.07,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2129,7 +2279,7 @@
         "best_price": 50.17,
         "best_move_pct": 3.81,
         "current_price": 49.15,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADSK",
@@ -2158,7 +2308,7 @@
         "best_price": 229.38,
         "best_move_pct": 0.0,
         "current_price": 218.36,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "TSLA",
@@ -2187,7 +2337,7 @@
         "best_price": 406.02,
         "best_move_pct": 16.3,
         "current_price": 389.96,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "KDP",
@@ -2216,7 +2366,7 @@
         "best_price": 33.81,
         "best_move_pct": 2.64,
         "current_price": 33.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -2245,7 +2395,7 @@
         "best_price": 467.15,
         "best_move_pct": 6.24,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2279,7 +2429,7 @@
         "best_price": 57.47,
         "best_move_pct": 5.35,
         "current_price": 54.47,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADSK",
@@ -2308,7 +2458,7 @@
         "best_price": 232.35,
         "best_move_pct": 0.56,
         "current_price": 218.36,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "KDP",
@@ -2337,7 +2487,7 @@
         "best_price": 33.81,
         "best_move_pct": 2.18,
         "current_price": 33.02,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CSX",
@@ -2366,7 +2516,7 @@
         "best_price": 50.17,
         "best_move_pct": 4.11,
         "current_price": 49.15,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "TSLA",
@@ -2395,7 +2545,7 @@
         "best_price": 406.02,
         "best_move_pct": 16.75,
         "current_price": 389.96,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2429,7 +2579,7 @@
         "best_price": 210.3,
         "best_move_pct": 1.01,
         "current_price": 202.24,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -2458,7 +2608,7 @@
         "best_price": 39.98,
         "best_move_pct": -14.85,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -2487,7 +2637,7 @@
         "best_price": 98.44,
         "best_move_pct": 5.35,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "TSLA",
@@ -2516,7 +2666,7 @@
         "best_price": 406.02,
         "best_move_pct": 16.33,
         "current_price": 389.96,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -2545,7 +2695,7 @@
         "best_price": 467.15,
         "best_move_pct": 2.04,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2579,7 +2729,7 @@
         "best_price": 201.81,
         "best_move_pct": 3.71,
         "current_price": 195.56,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "FTNT",
@@ -2608,7 +2758,7 @@
         "best_price": 165.76,
         "best_move_pct": -10.22,
         "current_price": 213.79,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWD",
@@ -2637,7 +2787,7 @@
         "best_price": 222.34,
         "best_move_pct": -13.59,
         "current_price": 269.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -2666,7 +2816,7 @@
         "best_price": 39.98,
         "best_move_pct": -10.88,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -2695,7 +2845,7 @@
         "best_price": 98.44,
         "best_move_pct": 9.76,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2729,7 +2879,7 @@
         "best_price": 201.81,
         "best_move_pct": 2.52,
         "current_price": 195.56,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -2758,7 +2908,7 @@
         "best_price": 39.98,
         "best_move_pct": -11.63,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WDAY",
@@ -2787,7 +2937,7 @@
         "best_price": 176.96,
         "best_move_pct": 3.41,
         "current_price": 167.46,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -2816,7 +2966,7 @@
         "best_price": 98.44,
         "best_move_pct": 8.34,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -2845,7 +2995,7 @@
         "best_price": 477.78,
         "best_move_pct": 4.14,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -2879,7 +3029,7 @@
         "best_price": 222.34,
         "best_move_pct": -16.84,
         "current_price": 269.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "MSFT",
@@ -2908,7 +3058,7 @@
         "best_price": 477.78,
         "best_move_pct": 6.13,
         "current_price": 457.38,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "DXCM",
@@ -2937,7 +3087,7 @@
         "best_price": 82.49,
         "best_move_pct": 13.75,
         "current_price": 81.9,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "FTNT",
@@ -2966,7 +3116,7 @@
         "best_price": 165.76,
         "best_move_pct": -7.01,
         "current_price": 213.79,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -2995,7 +3145,7 @@
         "best_price": 39.98,
         "best_move_pct": -16.5,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -3029,7 +3179,7 @@
         "best_price": 222.34,
         "best_move_pct": -18.11,
         "current_price": 269.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "DXCM",
@@ -3058,7 +3208,7 @@
         "best_price": 82.49,
         "best_move_pct": 15.24,
         "current_price": 81.9,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -3087,7 +3237,7 @@
         "best_price": 39.98,
         "best_move_pct": -26.79,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CTAS",
@@ -3116,7 +3266,7 @@
         "best_price": 231.93,
         "best_move_pct": 6.17,
         "current_price": 225.68,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -3145,7 +3295,7 @@
         "best_price": 51.27,
         "best_move_pct": -18.72,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -3179,7 +3329,7 @@
         "best_price": 222.34,
         "best_move_pct": -18.11,
         "current_price": 269.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "DXCM",
@@ -3208,7 +3358,7 @@
         "best_price": 82.49,
         "best_move_pct": 15.24,
         "current_price": 81.9,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -3237,7 +3387,7 @@
         "best_price": 39.98,
         "best_move_pct": -26.79,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CTAS",
@@ -3266,7 +3416,7 @@
         "best_price": 231.93,
         "best_move_pct": 6.17,
         "current_price": 225.68,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTC",
@@ -3295,7 +3445,7 @@
         "best_price": 51.27,
         "best_move_pct": -18.72,
         "current_price": 55.52,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -3329,7 +3479,7 @@
         "best_price": 39.98,
         "best_move_pct": -23.45,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "TTWO",
@@ -3388,7 +3538,7 @@
         "best_price": 106.46,
         "best_move_pct": 21.14,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "RKLB",
@@ -3417,7 +3567,7 @@
         "best_price": 50.53,
         "best_move_pct": -13.16,
         "current_price": 51.95,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "WDAY",
@@ -3446,7 +3596,7 @@
         "best_price": 178.78,
         "best_move_pct": 1.64,
         "current_price": 167.46,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -3480,7 +3630,7 @@
         "best_price": 197.78,
         "best_move_pct": -16.81,
         "current_price": 204.81,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTU",
@@ -3509,7 +3659,7 @@
         "best_price": 290.69,
         "best_move_pct": 7.51,
         "current_price": 274.95,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -3538,7 +3688,7 @@
         "best_price": 39.98,
         "best_move_pct": -16.74,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "SNDK",
@@ -3567,7 +3717,7 @@
         "best_price": 106.46,
         "best_move_pct": 18.62,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "ADSK",
@@ -3596,7 +3746,7 @@
         "best_price": 254.66,
         "best_move_pct": 5.43,
         "current_price": 218.36,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
@@ -3630,7 +3780,7 @@
         "best_price": 106.46,
         "best_move_pct": 25.25,
         "current_price": 83.8,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "TTWO",
@@ -3659,7 +3809,7 @@
         "best_price": 197.78,
         "best_move_pct": -14.12,
         "current_price": 204.81,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "INTU",
@@ -3688,7 +3838,7 @@
         "best_price": 290.69,
         "best_move_pct": 6.77,
         "current_price": 274.95,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "CRWV",
@@ -3717,7 +3867,7 @@
         "best_price": 39.98,
         "best_move_pct": -9.47,
         "current_price": 51.55,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       },
       {
         "symbol": "PYPL",
@@ -3746,7 +3896,7 @@
         "best_price": 60.62,
         "best_move_pct": 2.47,
         "current_price": 54.47,
-        "last_checked": "2027-01-01"
+        "last_checked": "2027-01-02"
       }
     ]
   },
